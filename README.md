@@ -1,37 +1,3 @@
-ecommerce-app/
-│-- controllers/         # Handles business logic for routes
-│   ├-- authController.js
-│   ├-- cartController.js
-│   ├-- orderController.js
-│   └-- productController.js
-│
-│-- models/              # Sequelize models for database tables
-│   ├-- User.js
-│   ├-- Cart.js
-│   ├-- Order.js
-│   ├-- OrderItem.js
-│   └-- Product.js
-│
-│-- routes/              # API route definitions
-│   ├-- authRoutes.js
-│   ├-- cartRoutes.js
-│   ├-- orderRoutes.js
-│   └-- productRoutes.js
-│
-│-- middlewares/         # Middleware for auth, error handling, uploads, rate limiting
-│   ├-- authMiddleware.js
-│   ├-- errorMiddleware.js
-│   ├-- rateLimiter.js
-│   └-- uploadMiddleware.js
-│
-│-- config/              # Database configuration
-│   └-- db.js
-│
-│-- uploads/             # Stores uploaded product images
-│-- server.js            # Entry point of the app
-│-- package.json
-│-- .env                 # Environment variables
-
 # Installation Setup
 
 git clone https://github.com/gitteenathomas-prog/ecommerce-app
