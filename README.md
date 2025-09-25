@@ -34,7 +34,7 @@ ecommerce-app/
 
 # Installation Setup
 
-git clone <your-repo-url>
+git clone https://github.com/gitteenathomas-prog/ecommerce-app
 cd ecommerce-app
 
 # Install dependencies
